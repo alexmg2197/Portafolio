@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+/* =========================
+   VARIABLES DE COLOR
+========================= */
+
+:root {
+      --bg-main: #0f172a;
+      --text-main: #f8fafc;
+      --red-main: #ef4444; /* Puedes cambiar este color al que prefieras */
+      --gradient-main: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    }
+
+    body {
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Animación de flotado para la imagen PNG */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
